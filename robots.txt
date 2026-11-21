@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mshmwr.github.io/world-festival-calendar/sitemap.xml
